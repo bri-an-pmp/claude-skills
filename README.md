@@ -47,3 +47,9 @@ Open a short-lived branch, pull-request into `main`, then delete the branch:
 | Source or fact fixes | `fix/<skill>-<what>` |
 | README / catalog only | `docs/readme` |
 | Throwaway experiment | `wip/<topic>` |
+
+Before your first commit on a new machine, set git to your GitHub noreply address (GitHub → Settings → Emails). Otherwise your commits won't link to your account.
+
+```bash
+git config --global user.email "169122214+bri-an-pmp@users.noreply.github.com"
+```
