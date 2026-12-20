@@ -39,29 +39,10 @@ Search all sources in parallel. Do not wait for one before starting the next.
 ### Source priority order (for resolving conflicts)
 
 1. **Confluence IH space**
-   - cloudId: `0bef3c6f-8a40-4eae-a082-f87e3da341bd` | space key: `IH`
    - Search by keyword first; if topic is known, fetch the relevant page directly
-   - Key pages by topic:
-     | Topic | Page ID |
-     |---|---|
-     | AIVS / AI Visual Search | `2674067738` |
-     | AI Security Practices | `3510992898` |
-     | Security & AI | `3452239874` |
-     | AILA / Assisted Metadata | `3261464577` |
-     | SSO Config | `2674165832` |
-     | Compliance / Security | `2563998579`, `2564096847` |
-     | Brand Studio FAQ | `2883584032` |
-     | Brand Studio Product Page | `2884665462` |
-     | Sub-Processors | `2563965711` |
-     | HubSpot Integration | `2694381618` |
-     | MDC / Media Delivery Cloud | `2674035559` |
-     | Product Hub Import | `3899818023` |
-     | Product Hub MCP FAQ | `3941335070` |
-     | AI Bulk Update Assistant | `3737190434` |
-     | Shopify Integration | `3729981492` |
+   - Key topics to search: AIVS / AI Visual Search, AI Security Practices, Security & AI, AILA / Assisted Metadata, SSO Config, Compliance / Security, Brand Studio FAQ, Brand Studio Product Page, Sub-Processors, HubSpot Integration, MDC / Media Delivery Cloud, Product Hub Import, Product Hub MCP FAQ, AI Bulk Update Assistant, Shopify Integration
 
 2. **Slack #product_questions**
-   - Channel ID: `C02AKEF8FHD`
    - Search for the specific claim or topic
    - Prioritize threads from the last 6 months
    - Weight responses from known SMEs: Brian Athey and other Canto product experts
