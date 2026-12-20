@@ -64,8 +64,7 @@ Search all sources in parallel. Do not wait for one before starting the next.
    - Channel ID: `C02AKEF8FHD`
    - Search for the specific claim or topic
    - Prioritize threads from the last 6 months
-   - Weight responses from known SMEs: Brian Athey, Taylor Summers, Cleo Quiambao,
-     Tanya Arora, Will Ponton, Stephan Kühnel, Amrithash Krishnachandran, Patricia Latvala
+   - Weight responses from known SMEs: Brian Athey and other Canto product experts
 
 3. **Canto Help Center** — `support.canto.com`
    - Web search or direct fetch for relevant Help Center articles
@@ -131,7 +130,7 @@ Correction: [corrected version of the second claim]
 ✅ CONFIRMED
 
 AI at Canto — Security Practices, Feb 2026 — Canto does not train foundational AI models using customer data
-#product_questions — Taylor Summers, Jul 9 2026 — AIVS uses public datasets only; client data never used to train or update the model
+#product_questions — Canto SME, Jul 9 2026 — AIVS uses public datasets only; client data never used to train or update the model
 
 **Single claim, contradicted:**
 
